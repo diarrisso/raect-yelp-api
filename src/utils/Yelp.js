@@ -4,7 +4,7 @@ const apiKey = "v1Y6yPL37IWetJ_xmXqw7HdlLKdq1DvxbtlcRAlKQZQPUmpBOXymTgZSOB6EaR_S
 const Yelp = {
     search(term, location, sortBy) {
         return fetch(
-            `http://cors-anywhere.herokuapp.com/https://api.yelp.com/v3/businesses/search?term=${term}&location=${location}&sort_by=${sortBy}`,
+            `https://cors-anywhere.herokuapp.com/https://api.yelp.com/v3/businesses/search?term=${term}&location=${location}&sort_by=${sortBy}`,
             {
                 headers: {
                     Authorization: `Bearer ${apiKey}`,

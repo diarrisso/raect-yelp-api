@@ -7,12 +7,11 @@ import Yelp from "../../utils/Yelp";
 
 const App = () => {
     const [businesses, setBusinesses] = useState([]);
-    const [term, setTerm] = useState("korean");
-    const [location, setLocation] = useState("New York");
+    const [term, setTerm] = useState("Döner");
+    const [location, setLocation] = useState("Bremen");
     const [sortBy, setSortBy] = useState("best_match");
 
-    const apiKey =
-        "v1Y6yPL37IWetJ_xmXqw7HdlLKdq1DvxbtlcRAlKQZQPUmpBOXymTgZSOB6EaR_S8pN_s-LKbbrPcelU8hRHN4xnMHHO-qnvCnzRKLtsUJMDCfgGoQjz7oGUPuhIZHYx";
+    const apiKey = "v1Y6yPL37IWetJ_xmXqw7HdlLKdq1DvxbtlcRAlKQZQPUmpBOXymTgZSOB6EaR_S8pN_s-LKbbrPcelU8hRHN4xnMHHO-qnvCnzRKLtsUJMDCfgGoQjz7oGUPuhIZHYx";
 
     useEffect(() => {
         fetch(
@@ -53,7 +52,7 @@ const App = () => {
 
     return (
         <div className={styles.App}>
-            <h1>Finde Restaurants weltweit</h1>
+            <h1>ravenous</h1>
             <SearchBar searchYelp={searchYelp} />
             <BusinessList businesses={businesses} />
         </div>
