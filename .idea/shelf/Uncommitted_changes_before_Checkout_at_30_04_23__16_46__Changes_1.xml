@@ -1,0 +1,29 @@
+<changelist name="Uncommitted_changes_before_Checkout_at_30_04_23,_16_46_[Changes]1" date="1682866011646" recycled="true" deleted="true">
+  <option name="PATH" value="$PROJECT_DIR$/.idea/shelf/Uncommitted_changes_before_Checkout_at_30_04_23,_16_46_[Changes]1/shelved.patch" />
+  <option name="DESCRIPTION" value="Uncommitted changes before Checkout at 30.04.23, 16:46 [Changes]" />
+  <binary>
+    <option name="BEFORE_PATH" value="node_modules/.cache/default-development/0.pack" />
+    <option name="AFTER_PATH" value="node_modules/.cache/default-development/0.pack" />
+    <option name="SHELVED_PATH" value="$PROJECT_DIR$/.idea/shelf/Uncommitted_changes_before_Checkout_at_30_04_23,_16_46_[Changes]1/0.pack" />
+  </binary>
+  <binary>
+    <option name="BEFORE_PATH" value="node_modules/.cache/default-development/index.pack" />
+    <option name="AFTER_PATH" value="node_modules/.cache/default-development/index.pack" />
+    <option name="SHELVED_PATH" value="$PROJECT_DIR$/.idea/shelf/Uncommitted_changes_before_Checkout_at_30_04_23,_16_46_[Changes]1/index.pack" />
+  </binary>
+  <binary>
+    <option name="BEFORE_PATH" value="node_modules/.cache/default-development/12.pack" />
+    <option name="AFTER_PATH" value="node_modules/.cache/default-development/12.pack" />
+    <option name="SHELVED_PATH" value="$PROJECT_DIR$/.idea/shelf/Uncommitted_changes_before_Checkout_at_30_04_23,_16_46_[Changes]1/12.pack" />
+  </binary>
+  <binary>
+    <option name="BEFORE_PATH" value="node_modules/.cache/default-development/11.pack" />
+    <option name="AFTER_PATH" value="node_modules/.cache/default-development/11.pack" />
+    <option name="SHELVED_PATH" value="$PROJECT_DIR$/.idea/shelf/Uncommitted_changes_before_Checkout_at_30_04_23,_16_46_[Changes]1/11.pack" />
+  </binary>
+  <binary>
+    <option name="BEFORE_PATH" value="node_modules/.cache/default-development/index.pack.old" />
+    <option name="AFTER_PATH" value="node_modules/.cache/default-development/index.pack.old" />
+    <option name="SHELVED_PATH" value="$PROJECT_DIR$/.idea/shelf/Uncommitted_changes_before_Checkout_at_30_04_23,_16_46_[Changes]1/index.pack.old" />
+  </binary>
+</changelist>
